@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Більше Парфумів</title>
+    <link rel="stylesheet" href="more-perfumes.css">
+</head>
+<body>
+    <header>
+        <img src="https://png.pngtree.com/png-clipart/20241217/original/pngtree-a-logo-of-gold-square-perfume-bottle-with-slight-png-image_17951794.png" alt="Логотип" class="logo">
+        <h1>Колекція Парфумів</h1>
+        <nav>
+            <button onclick="window.close()">Закрити</button>
+        </nav>
+    </header>
+    
+    <section id="more-products">
+        <h2>Більше Парфумів</h2>
+        <div id="perfume-container" class="perfume-grid">
+            <!-- Cards will be generated here -->
+        </div>
+    </section>
+    
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+                <!-- Modal content will be inserted here -->
+            </div>
+        </div>
+    </div>
+    
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="contacts">
+                <h3>Контакти</h3>
+                <p>Email: info@parfum.ua</p>
+                <p>Телефон: +380 123 456 789</p>
+                <p>Адреса: Київ, вул. Парфумна, 10</p>
+            </div>
+            <div class="social">
+                <h3>Соціальні мережі</h3>
+                <p><a href="https://www.facebook.com/">📘 Facebook</a> | <a href="https://www.instagram.com/">📸 Instagram</a> | <a href="https://web.telegram.org/">📱 Telegram</a></p>
+            </div>
+        </div>
+        <p>&copy; 2025 Сайт Парфумів. Всі права захищені.</p>
+    </footer>
+    <script>
+        const perfumes = [
+            { name: "Chanel No. 5", desc: "Класичний жіночий аромат з нотами троянди та жасмину. Створений у 1921 році.", rating: "★★★★★", image: "https://www.chanel.com/puls-img/q_auto:good,f_auto,dpr_1.1/1760518800434-backup-3d-n5-1x1_1080x1080.png", reviews: ["Чудовий класичний аромат!", "Ідеальний для вечора.", "Тримається довго."], recommendations: ["Dior J'adore", "Yves Saint Laurent Black Opium"] },
+
+
+            { name: "Dior Sauvage", desc: "Чоловічий аромат з нотами перцю та лаванди. Свіжий та інтенсивний.", rating: "★★★★★", image: "https://whitelabel.dior.com/dw/image/v2/BJSW_PRD/on/demandware.static/-/Sites-pcd-whitelabel-master/default/dw6643379f/Y0685240/Y0685240_E05_GHC.jpg?sw=700&sh=700", reviews: ["Свіжий і чоловічий.", "Дуже подобається.", "Ідеальний для щодня."], recommendations: ["Versace Eros", "Hugo Boss Bottled"] },
+
+
+            { name: "Gucci Guilty", desc: "Сміливий аромат з нотами рожевого перцю та лілейної долини.", rating: "★★★★☆", image: "https://cdn.notinoimg.com/detail_main_lq/gucci/8005610524177_04/guilty-absolute___230329.jpg", reviews: ["Сміливий і привабливий.", "Хороший для вечора.", "Трохи сильний."], recommendations: ["Tom Ford Black Orchid", "Chanel Coco Noir"] },
+
+
+            { name: "Versace Eros", desc: "Чоловічий аромат з нотами м'яти та ванільного боба.", rating: "★★★★★", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoNFVzu7XHfcg8qxyzr_X_dwtiH2vat_dA_A&s", reviews: ["Дуже приємний.", "Тримається добре.", "Рекомендую."], recommendations: ["Dior Sauvage", "Armani Code"] },
+            
+            { name: "Yves Saint Laurent Black Opium", desc: "Жіночий аромат з нотами кави та ванільного боба.", rating: "★★★★☆", image: "https://parfumcity.com.ua/files/products/8602.800x600.jpg", reviews: ["Солодкий і звабливий.", "Ідеальний для ночі.", "Тримається довго."], recommendations: ["Chanel No. 5", "Gucci Guilty"] },
+            
+            { name: "Tom Ford Oud Wood", desc: "Розкішний аромат з нотами агарового дерева та троянди.", rating: "★★★★★", image: "https://parfumer.org/photos/shares/Tom%20Ford/Tom-Ford-Oud-Wood-4.jpg", reviews: ["Розкішний і унікальний.", "Для справжніх цінителів.", "Дуже дорогий, але варто."], recommendations: ["Creed Aventus", "Hermes Terre d'Hermes"] },
+
+            
+            { name: "Calvin Klein Euphoria", desc: "Жіночий аромат з нотами лотоса та амбри.", rating: "★★★★☆", image: "https://content1.rozetka.com.ua/goods/images/big/561807253.jpg", reviews: ["Солодкий і жіночний.", "Хороший вибір.", "Тримається добре."], recommendations: ["Dolce & Gabbana Light Blue", "Lacoste Pour Femme"] },
+
+
+            { name: "Hugo Boss Bottled", desc: "Чоловічий аромат з нотами яблука та кориці.", rating: "★★★★★", image: "https://u.makeup.com.ua/s/si/sikrufkjf7uh.jpg", reviews: ["Класичний і стильний.", "Ідеальний для офісу.", "Рекомендую."], recommendations: ["Ralph Lauren Polo", "Burberry Brit"] },
+
+
+            { name: "Paco Rabanne 1 Million", desc: "Чоловічий аромат з нотами крові апельсина та кориці.", rating: "★★★★☆", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv_tBoXvBGist4MLOojnLipW4-VD2i-Uey0w&s", reviews: ["Сміливий і яскравий.", "Для молодих.", "Тримається добре."], recommendations: ["Versace Eros", "Prada Luna Rossa"] },
+
+
+
+
+
+
+            { name: "Armani Code", desc: "Чоловічий аромат з нотами цитрусу та шкіри.", rating: "★★★★★", image: "https://u.makeup.com.ua/l/le/le8o5cf6tp7c.jpg", reviews: ["Елегантний і сучасний.", "Хороший для вечора.", "Тримається довго."], recommendations: ["Hugo Boss Bottled", "Givenchy Gentlemen"] },
+            { name: "Lacoste Pour Femme", desc: "Жіночий аромат з нотами магнолії та персика.", rating: "★★★★☆", image: "https://images.prom.ua/6274154979_parfyum-zhenskij-lacoste.jpg", reviews: ["Свіжий і жіночний.", "Ідеальний для літа.", "Легкий аромат."], recommendations: ["Dolce & Gabbana Light Blue", "Jo Malone English Pear"] },
+            { name: "Burberry Brit", desc: "Чоловічий аромат з нотами груші та базиліку.", rating: "★★★★★", image: "https://loveparfum.com.ua/image/cache/catalog/product/009/F10-800x800.jpg", reviews: ["Свіжий і британський.", "Хороший для щодня.", "Рекомендую."], recommendations: ["Ralph Lauren Polo", "Hugo Boss Bottled"] },
+            { name: "Ralph Lauren Polo", desc: "Класичний чоловічий аромат з нотами трав та шкіри.", rating: "★★★★★", image: "https://i.makeupstore.co.il/0/03/03srcgiyij0y.jpg", reviews: ["Ікона стилю.", "Тримається добре.", "Для всіх випадків."], recommendations: ["Burberry Brit", "Armani Code"] },
+            { name: "Givenchy Gentlemen", desc: "Чоловічий аромат з нотами імбиру та кедра.", rating: "★★★★☆", image: "https://i.malva-parfume.ua/detail-maxi/37/50/375041bb1fb1ba039b97b67b54dd6e06.jpg", reviews: ["Елегантний і чоловічий.", "Хороший вибір.", "Трохи дорогий."], recommendations: ["Hermes Terre d'Hermes", "Bvlgari Man Wood Essence"] },
+            { name: "Prada Luna Rossa", desc: "Чоловічий аромат з нотами перцю та солі.", rating: "★★★★★", image: "https://i.malva-parfume.ua/detail-maxi/33/5d/335d763e5ce50aa7ee86d4ebdef14f46.png", reviews: ["Спортовий і свіжий.", "Ідеальний для активного життя.", "Рекомендую."], recommendations: ["Dior Sauvage", "Versace Eros"] },
+            { name: "Dolce & Gabbana Light Blue", desc: "Жіночий аромат з нотами яблука та кедра.", rating: "★★★★★", image: "https://888-plus.com/upload/iblock/620/tnxfbnzdmq90875kwei1ht0uwe4j68o8/dolce_gabbana_light_blue_pour_femme_edt_100_ml_2.jpg", reviews: ["Легкий і свіжий.", "Ідеальний для літа.", "Тримається добре."], recommendations: ["Lacoste Pour Femme", "Jo Malone English Pear"] },
+            { name: "Jo Malone English Pear", desc: "Жіночий аромат з нотами груші та чорної смородини.", rating: "★★★★☆", image: "https://i0.wp.com/britishbeautyblogger.com/wp-content/uploads/2021/08/Jo-Malone-London-English-Pear-Freesia-Cologne-3-e1629371732226.jpg?fit=600%2C614&ssl=1", reviews: ["Фруктовий і приємний.", "Хороший для щодня.", "Легкий."], recommendations: ["Dolce & Gabbana Light Blue", "Calvin Klein Euphoria"] },
+            { name: "Creed Aventus", desc: "Чоловічий аромат з нотами ананаса та дубового моху.", rating: "★★★★★", image: "https://black-amber.com.ua/image/catalog/Fragrance/FLORESANSE/71543_4.png", reviews: ["Елітний аромат.", "Для справжніх джентльменів.", "Дуже дорогий."], recommendations: ["Tom Ford Oud Wood", "Hermes Terre d'Hermes"] },
+            { name: "Hermes Terre d'Hermes", desc: "Чоловічий аромат з нотами грейпфруту та кедра.", rating: "★★★★★", image: "https://voenso.com/storage/1606/conversions/Hermes-Terre-d'Hermes-Parfum-02-thumb.webp", reviews: ["Земляний і свіжий.", "Ідеальний для природи.", "Рекомендую."], recommendations: ["Creed Aventus", "Bvlgari Man Wood Essence"] },
+            { name: "Bvlgari Man Wood Essence", desc: "Чоловічий аромат з нотами грейпфруту та сандалового дерева.", rating: "★★★★☆", image: "https://pwa-api.eva.ua/img/512/512/resize/5/0/505928_3_1763602764.jpg", reviews: ["Дерев'яний і чоловічий.", "Хороший для вечора.", "Тримається довго."], recommendations: ["Hermes Terre d'Hermes", "Givenchy Gentlemen"] }
+        ];
+
+        const container = document.getElementById('perfume-container');
+
+        function generatePerfumes() {
+            for (let i = 0; i < perfumes.length; i++) {
+                const perfume = perfumes[i];
+                
+                const card = document.createElement('div');
+                card.className = 'product';
+                card.innerHTML = `
+                    <img src="${perfume.image}" alt="${perfume.name}">
+                    <h3>${perfume.name}</h3>
+                    <p class="rating">${perfume.rating}</p>
+                    <p class="desc">${perfume.desc}</p>
+                    <button class="btn" onclick="showModal(${i})">Більше інформації</button>
+                `;
+                container.appendChild(card);
+            }
+        }
+
+        
+
+        generatePerfumes();
+
+        function showModal(index) {
+            const perfume = perfumes[index];
+            const modal = document.getElementById('modal');
+            const modalBody = document.getElementById('modal-body');
+            
+            modalBody.innerHTML = `
+                <img src="${perfume.image}" alt="${perfume.name}" style="width: 200px; height: 200px; object-fit: cover;">
+                <h2>${perfume.name}</h2>
+                <p class="rating">${perfume.rating}</p>
+                <p>${perfume.desc}</p>
+                <h3>Відгуки:</h3>
+                <ul>
+                    ${perfume.reviews.map(review => `<li>${review}</li>`).join('')}
+                </ul>
+                <h3>Рекомендації:</h3>
+                <ul>
+                    ${perfume.recommendations.map(rec => `<li>${rec}</li>`).join('')}
+                </ul>
+            `;
+            
+            modal.style.display = 'block';
+        }
+
+        function closeModal() {
+            document.getElementById('modal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('modal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html></content>

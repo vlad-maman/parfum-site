@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт Парфумів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="https://png.pngtree.com/png-clipart/20241217/original/pngtree-a-logo-of-gold-square-perfume-bottle-with-slight-png-image_17951794.png" alt="Логотип" class="logo">
+        <h1>Колекція Парфумів</h1>
+        <nav>
+            <button onclick="scrollToSection('products')">Парфуми</button>
+            <button onclick="scrollToSection('testimonials')">Відгуки</button>
+            <button onclick="scrollToSection('footer')">Контакти</button>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <div class="floating-element">🌸</div>
+        <div class="floating-element">💧</div>
+        <div class="floating-element">🌹</div>
+        <div class="floating-element">👑</div>
+        <h2>Відкрийте Світ Ароматів</h2>
+    </section>
+    
+    <section class="products" id="products">
+     
+        <div class="product">
+            <div class="badge">Популярний</div>
+            <img src="https://atelierrebul.be/cdn/shop/products/groene-thee-eau-de-cologne-200ml-736554.jpg?v=1675157776&width=1200" alt="Eau de Cologne">
+            <span class="icon">🌿</span>
+            <h3>Eau de Cologne</h3>
+            <div class="rating">★★★★☆</div>
+            <p>Легкий, освіжаючий аромат з концентрацією 2-5%. Ідеальний для щоденного використання.</p>
+            <p><strong>Переваги:</strong> Тримається 2-4 години, економічний, підходить для всіх.</p>
+            <p><em>Ідеально для: Спорту, офісу, щодення.</em></p>
+            <button class="btn" onclick="showModal('Eau de Cologne', 'Детальна інформація про Eau de Cologne 🌿: Легкий, освіжаючий аромат з концентрацією 2-5%. Ідеальний для щоденного використання. Складається з води, спирту та ефірних олій. Тримається 2-4 години. Підходить для всіх типів шкіри. Популярні ноти: цитрус, трава, м\'ята. 💚 Економічний варіант для повсякденного життя. Не містить алергенів. Рекомендується для чоловіків та жінок. 🌸', 'https://atelierrebul.be/cdn/shop/products/groene-thee-eau-de-cologne-200ml-736554.jpg?v=1675157776&width=1200', 'Найкращий для щодня! 😊', '★★★★★', 'Дуже свіжий аромат. 🌿', '★★★★☆')">Дізнатися більше</button>
+        </div>
+        <div class="product">
+            <div class="badge">Топ Продаж</div>
+            <img src="VC_RED_LUCRETHIA_LifeStyle_1080x1080_74642f59-efb9-49fc-8554-052d6e5534b1_1024x1024.webp" alt="Eau de Toilette">
+            <span class="icon">💧</span>
+            <h3>Eau de Toilette</h3>
+            <div class="rating">★★★★★</div>
+            <p>Популярний варіант з концентрацією 5-15%. Баланс між легкістю та інтенсивністю.</p>
+            <p><strong>Переваги:</strong> Тримається 4-8 годин, універсальний, доступний.</p>
+            <p><em>Ідеально для: Роботи, зустрічей, вечора.</em></p>
+            <button class="btn" onclick="showModal('Eau de Toilette', 'Детальна інформація про Eau de Toilette 💧: Популярний варіант з концентрацією 5-15%. Баланс між легкістю та інтенсивністю. Тримається 4-8 годин. Складається з води, спирту та ефірних олій у вищій концентрації. Підходить для офісу, зустрічей. Популярні ноти: фрукти, квіти, спеції. 🌟 Універсальний аромат для будь-якого випадку. Доступний за ціною. Рекомендується для молоді. 😊', 'VC_RED_LUCRETHIA_LifeStyle_1080x1080_74642f59-efb9-49fc-8554-052d6e5534b1_1024x1024.webp', 'Ідеально для роботи! 💼', '★★★★★', 'Свіжий та приємний. 🌸', '★★★★☆')">Дізнатися більше</button>
+        </div>
+        <div class="product">
+            <div class="badge">Преміум</div>
+            <img src="gf-asLL-4BvS-xLN9_avon-994x828.jpg" alt="Eau de Parfum">
+            <span class="icon">🌹</span>
+            <h3>Eau de Parfum</h3>
+            <div class="rating">★★★★★</div>
+            <p>Більш інтенсивний аромат з концентрацією 15-20%. Для вечора та особливих випадків.</p>
+            <p><strong>Переваги:</strong> Тримається 6-12 годин, багатий шлейф, преміум якість.</p>
+            <p><em>Ідеально для: Романтичних зустрічей, свят.</em></p>
+            <button class="btn" onclick="showModal('Eau de Parfum', 'Детальна інформація про Eau de Parfum 🌹: Більш інтенсивний аромат з концентрацією 15-20%. Для вечора та особливих випадків. Тримається 6-12 годин. Складається з високої концентрації ефірних олій. Підходить для романтичних зустрічей, свят. Популярні ноти: троянда, жасмин, ваніль. 💖 Багатий шлейф, преміум якість. Довговічний аромат. Рекомендується для вечора. 🌙', 'gf-asLL-4BvS-xLN9_avon-994x828.jpg', 'Романтичний вибір! 💕', '★★★★★', 'Інтенсивний аромат. 🔥', '★★★★☆')">Дізнатися більше</button>
+        </div>
+        <div class="product">
+            <div class="badge">Елітний</div>
+            <img src="New_(4).png" alt="Parfum">
+            <span class="icon">👑</span>
+            <h3>Parfum</h3>
+            <div class="rating">★★★★★</div>
+            <p>Найконцентрованіший аромат з 20-30% ефірних олій. Для справжніх гурманів.</p>
+            <p><strong>Переваги:</strong> Тримається 12+ годин, унікальний, довговічний.</p>
+            <p><em>Ідеально для: Особливих подій, колекціонерів.</em></p>
+            <button class="btn" onclick="showModal('Parfum', 'Детальна інформація про Parfum 👑: Найконцентрованіший аромат з 20-30% ефірних олій. Для справжніх гурманів. Тримається 12+ годин. Складається майже повністю з натуральних олій. Підходить для особливих подій, колекціонерів. Популярні ноти: пачулі, сандал, мускус. 🏆 Унікальний, довговічний аромат. Найвища якість. Рекомендується для експертів. ✨', 'New_(4).png', 'Ексклюзивний аромат! 👑', '★★★★★', 'Довговічний шлейф. 🌟', '★★★★★')">Дізнатися більше</button>
+        </div>
+           <div class="floating-ball"></div>
+        <div class="floating-ball"></div>
+        <div class="floating-ball"></div>
+        <div class="floating-ball"></div>
+        <div class="floating-ball"></div>
+    </section>
+    <section class="more-perfumes">
+        <a href="more-perfumes.html" target="_blank"><button class="more-btn">Дивитися більше парфумів</button></a>
+    </section>
+    
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modal-floating">✨</div>
+
+
+            <div class="modal-floating">🎉</div>
+           
+            <div class="modal-floating">⭐</div>
+            <h2 id="modal-title"></h2>
+            <div class="modal-body">
+                <div class="modal-photo">
+                    <img id="modal-img" src="" alt="Фото парфумів">
+                </div>
+                <div class="modal-info">
+                    <h3>Інформація</h3>
+                    <p id="modal-text"></p>
+                </div>
+                <div class="modal-reviews" id="modal-reviews">
+                    <h3>Відгуки</h3>
+                    <div class="review">
+                        <p>"Найкращі парфуми, які я коли-небудь купував! 😍" - Олексій, Київ</p>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <div class="review">
+                        <p>"Широкий вибір та чудова якість. 👍" - Марія, Львів</p>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <div class="review">
+                        <p>"Дуже задоволений покупкою, аромат тримається довго. 🌟" - Андрій, Одеса</p>
+                        <div class="stars">★★★★☆</div>
+                    </div>
+                    <div class="review">
+                        <p>"Рекомендую всім, хто любить якісні парфуми. 💖" - Ірина, Харків</p>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <div class="review">
+                        <p>"Сайт зручний, доставка швидка. 🚚" - Сергій, Дніпро</p>
+                        <div class="stars">★★★★☆</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <section class="testimonials" id="testimonials">
+        <h2>Відгуки Клієнтів</h2>
+        <div class="testimonials-container">
+            <div class="positive-reviews">
+                <h3>Позитивні відгуки</h3>
+                <div class="testimonial">
+                    <p>"Найкращі парфуми, які я коли-небудь купував!"</p>
+                    <div class="stars">★★★★★</div>
+                    <img width="120px" height="120px" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Фото Олексій" class="testimonial-img">
+                    <cite>- Олексій, Київ</cite>
+                    <div class="feedback">
+                        <button class="like-btn">❤️ 0</button>
+                        <button class="dislike-btn">👎 0</button>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p>"Широкий вибір та чудова якість."</p>
+                    <div class="stars">★★★★★</div>
+                    <img width="120px" height="120px" src="https://i.pinimg.com/474x/33/42/86/3342867405ba07b0e027c825de9762c8.jpg" alt="Фото Марія" class="testimonial-img">
+                    <cite>- Марія, Львів</cite>
+                    <div class="feedback">
+                        <button class="like-btn">❤️ 0</button>
+                        <button class="dislike-btn">👎 0</button>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p>"Рекомендую всім, хто любить якісні парфуми."</p>
+                    <div class="stars">★★★★★</div>
+                    <img width="120px" height="120px"src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Фото Ірина" class="testimonial-img">
+                    <cite>- Ірина, Харків</cite>
+                    <div class="feedback">
+                        <button class="like-btn">❤️ 0</button>
+                        <button class="dislike-btn">👎 0</button>
+                    </div>
+                </div>
+            </div>
+            <div class="negative-reviews">
+                <h3>Негативні відгуки</h3>
+                <div class="testimonial">
+                    <p>"Аромат тримається недовго, розчарований."</p>
+                    <div class="stars">★★☆☆☆</div>
+                    <img width="120px" height="120px" src="https://sistem-life.com/files/resized/blog/basic-needs-of-a-man.1100x600.jpg" alt="Фото Андрій" class="testimonial-img">
+                    <cite>- Андрій, Одеса</cite>
+                    <div class="feedback">
+                        <button class="like-btn">❤️ 0</button>
+                        <button class="dislike-btn">👎 0</button>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p>"Сайт зручний, але доставка затрималася."</p>
+                    <div class="stars">★★★☆☆</div>
+                    <img width="120px" height="120px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR84h6vp85p4c17VWNXdIahvIA8NXdyzc6TEQ&s" alt="Фото Сергій" class="testimonial-img">
+                    <cite>- Сергій, Дніпро</cite>
+                    <div class="feedback">
+                        <button class="like-btn">❤️ 0</button>
+                        <button class="dislike-btn">👎 0</button>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p>"Ціна завищена для такої якості."</p>
+                    <div class="stars">★☆☆☆☆</div>
+                    <img width="120px" height="120px" src="https://img.freepik.com/free-photo/portrait-blonde-woman-looking-photographer_23-2148348970.jpg?semt=ais_user_personalization&w=740&q=80" alt="Фото Анна" class="testimonial-img">
+                    <cite>- Анна, Львів</cite>
+                    <div class="feedback">
+                        <button class="like-btn">❤️ 0</button>
+                        <button class="dislike-btn">👎 0</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="floating-testimonial">⭐</div>
+        <div class="floating-testimonial">😊</div>
+        <div class="floating-testimonial">👍</div>
+        <div class="floating-testimonial">❤️</div>
+    
+    </section>
+    
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="contacts">
+                <h3>Контакти</h3>
+                <p>Email: info@parfum.ua</p>
+                <p>Телефон: +380 123 456 789</p>
+                <p>Адреса: Київ, вул. Парфумна, 10</p>
+            </div>
+            <div class="social">
+                <h3>Соціальні мережі</h3>
+                <p><a href="https://www.facebook.com/">📘 Facebook</a> | <a href="https://www.instagram.com/">📸 Instagram</a> | <a href="https://web.telegram.org/">📱 Telegram</a></p>
+            </div>
+        </div>
+        <p>&copy; 2025 Сайт Парфумів. Всі права захищені.</p>
+    </footer>
+    <script>
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function showModal(title, text, imgSrc, review1, stars1, review2, stars2) {
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-text').textContent = text;
+            document.getElementById('modal-img').src = imgSrc;
+            const reviewsDiv = document.getElementById('modal-reviews');
+            reviewsDiv.innerHTML = `
+                <h3>Відгуки</h3>
+                <div class="review">
+                    <p>"${review1}"</p>
+                    <div class="stars">${stars1}</div>
+                </div>
+                <div class="review">
+                    <p>"${review2}"</p>
+                    <div class="stars">${stars2}</div>
+                </div>
+            `;
+            document.getElementById('modal').style.display = 'flex';
+        }
+        
+        function closeModal() {
+            document.getElementById('modal').style.display = 'none';
+        }
+        
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('modal')) {
+                closeModal();
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.like-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    let parts = btn.textContent.split(' ');
+                    let count = parseInt(parts[1]);
+                    count++;
+                    btn.textContent = '❤️ ' + count;
+                });
+            });
+            document.querySelectorAll('.dislike-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    let parts = btn.textContent.split(' ');
+                    let count = parseInt(parts[1]);
+                    count++;
+                    btn.textContent = '👎 ' + count;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
